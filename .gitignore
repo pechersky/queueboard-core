@@ -10,3 +10,4 @@ triage.html
 # no longer committed automatically
 # regenerate using `cat processed_data/all_pr_data.json.* > processed_data/all_pr_data.json`
 processed_data/all_pr_data.json
+celerybeat-schedule*
